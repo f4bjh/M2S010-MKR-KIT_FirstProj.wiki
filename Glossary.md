@@ -1,3 +1,3 @@
-* MSS = SmartFusion2 Microcontroller Subsystem (
+* MSS = SmartFusion2 Microcontroller Subsystem
 
 * FIC = Fabric Interface Controller
